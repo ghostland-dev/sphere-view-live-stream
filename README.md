@@ -2,12 +2,18 @@
 
 Immersive 360° panoramic viewer.
 
+**[Open the live demo](https://ghostland-dev.github.io/sphere-view-live-stream/)**
+
+![Screenshot of 360° VR Viewer](docs/screenshot.png)
+
+The interface is in French.
+
 ## Features
 
 - React Three Fiber rendering
 - Gallery and creation flow
 
-## Tech Stack
+## Tech stack
 
 - Vite
 - React
@@ -19,7 +25,7 @@ Immersive 360° panoramic viewer.
 - Three.js
 - React Three Fiber
 
-## Getting Started
+## Getting started
 
 ```bash
 git clone https://github.com/ghostland-dev/sphere-view-live-stream.git
@@ -34,15 +40,10 @@ Other scripts:
 - `npm run lint`: eslint .
 - `npm run preview`: vite preview
 
-## Deploy
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fghostland-dev%2Fsphere-view-live-stream)
-
-Click the button to deploy your own copy on Vercel in one step.
-
 ## Author
 
-**Ismail.M**, Software Engineer & DevOps
+**Ismail Mouyahada**, software and DevOps engineer
 
-- GitHub: [@ghostland-dev](https://github.com/ghostland-dev)
-- Website: [ismail-mouyahada.com](https://www.ismail-mouyahada.com)
+- [GitHub](https://github.com/ghostland-dev)
+- [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada/)
+- [Website](https://www.ismail-mouyahada.com)
